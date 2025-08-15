@@ -1,0 +1,50 @@
+.header{
+    width: 100%;
+    background-color: #fff;
+    height: 80px;
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    box-shadow: -1px 4px 5px 0px rgba(224,220,220,0.75);
+-webkit-box-shadow: -1px 4px 5px 0px rgba(224,220,220,0.75);
+-moz-box-shadow: -1px 4px 5px 0px rgba(224,220,220,0.75);
+    z-index: 1000;
+}
+.header_left{
+    display: flex;
+    align-items: center;
+    width: 60%;
+    justify-content: space-between;
+}
+.header_logo{
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.header_menu{
+    font-family: Madefor-Display-Bold, "Madefor Display", "Helvetica Neue", Helvetica, Arial, メイリオ, Meiryo, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro W3", "Hiragino Kaku Gothic Pro", sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+}
+.header_menu_list{
+    list-style: none;
+    display: flex;
+    gap: 45px;
+    font-weight: 500;
+}
+.header_line{
+    width: 0.3px;
+    height: 50%;
+    background-color: #aaa;
+}
+.header_right{
+    display: flex;
+    align-items: center;
+    width: 10%;
+    justify-content: space-between;
+}
+.header_button{
+    text-decoration: underline;
+}

@@ -1,0 +1,80 @@
+.sub_header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #ccc;
+    width: 100%;
+    height: 70px;
+    font-family: "Wix Madefor Text", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    position: sticky;
+    top: 0;
+}
+.sub_header_content{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 50%; 
+    height: 100%;
+    justify-content: space-between;
+}
+.sub_header_search{
+    display: flex;
+    align-items: center;
+
+}
+.sub_header_search input{
+    display: none;
+}
+.sub_header_line{
+    width: 0.3px;
+    height: 50%;
+    background-color: #aaa;
+}
+.sub_header_button{
+    width: auto;
+    padding: 10px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 36px;
+    border-radius: 18px;
+    color: white;
+    background-color: #2979e9;
+    font-size: 14px;
+}
+.sub_header_menu{
+    position: absolute;
+    top: 70px;
+    right: 420px;
+
+    & ul{
+        list-style: none;
+        padding: 20px;
+        margin: 0;
+        background-color: #fff;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+        & li{
+            padding: 5px 0;
+            cursor: pointer;
+
+            &:last-child{
+                border-bottom: none;
+            }
+
+            &:hover{
+                background-color: #f5f5f5;
+            }
+        }
+
+        & .active{
+            font-weight: bold;
+            color: #2979e9;
+        }
+    }
+}
